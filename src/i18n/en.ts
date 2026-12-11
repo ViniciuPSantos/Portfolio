@@ -68,12 +68,26 @@ export const en: Dict = {
       {
         period: 'Aug 2026 — present',
         org: 'XP Inc.',
-        role: 'Backend Development Apprentice',
-        bullets: [
-          'Maintain C#/.NET and MongoDB APIs for the equities (variable income) area.',
-          'Upgraded applications to .NET 10 and updated the MongoDB drivers.',
-          'Took part in migrating gateways in production.',
-          'Monitor the applications with Dynatrace and Grafana.',
+        role: 'Software Engineering Apprentice',
+        teams: [
+          {
+            name: 'Growth PJ team',
+            period: 'Nov 2026 — present',
+            bullets: [
+              'Improve the responsiveness of pages delivered to end users, ensuring consistent layouts across devices and screen sizes.',
+              'Validate front-end sign-up flows, identifying and fixing issues that affect user onboarding.',
+            ],
+          },
+          {
+            name: 'Equities (variable income) team',
+            period: 'Aug 2026 — Nov 2026',
+            bullets: [
+              "Developed and maintained C#/.NET APIs for XP's equities platform, in a high-traffic financial-services environment.",
+              'Upgraded 2 production APIs from .NET 8 to .NET 10 and updated the MongoDB drivers, validating the changes with automated tests before release.',
+              'Migrated production APIs to a new API gateway, validating routing and integrations to ensure continuity of critical trading services.',
+              'Monitored releases and service health with Dynatrace and Grafana, analysing latency dashboards to reduce response times (p95/p99).',
+            ],
+          },
         ],
       },
       {

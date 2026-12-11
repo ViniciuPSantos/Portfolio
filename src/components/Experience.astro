@@ -23,13 +23,19 @@ const d = t(Astro.props.lang);
             <h3>
               {item.org} <span class="role">· {item.role}</span>
             </h3>
-            {'bullets' in item && (
-              <ul class="bullets">
-                {item.bullets.map((b) => (
-                  <li>{b}</li>
-                ))}
-              </ul>
-            )}
+            {'teams' in item &&
+              item.teams.map((team) => (
+                <div class="team">
+                  <h4>
+                    {team.name} <span class="team-period">· {team.period}</span>
+                  </h4>
+                  <ul class="bullets">
+                    {team.bullets.map((b) => (
+                      <li>{b}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             {'text' in item && <p class="text">{item.text}</p>}
           </div>
         </li>
@@ -84,6 +90,25 @@ const d = t(Astro.props.lang);
   .role {
     font-weight: 400;
     color: var(--text-muted);
+  }
+
+  .team {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .team h4 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .team-period {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-dim);
   }
 
   .bullets {

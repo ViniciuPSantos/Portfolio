@@ -66,12 +66,26 @@ export const pt = {
       {
         period: 'ago 2026 — atual',
         org: 'XP Inc.',
-        role: 'Jovem Aprendiz, desenvolvimento backend',
-        bullets: [
-          'Mantenho APIs em C#/.NET e MongoDB da área de renda variável.',
-          'Fiz upgrade de aplicações para .NET 10 e atualizei os drivers do MongoDB.',
-          'Participei da migração de gateways em produção.',
-          'Acompanho as aplicações com Dynatrace e Grafana.',
+        role: 'Jovem Aprendiz de Engenharia de Software',
+        teams: [
+          {
+            name: 'Time Growth PJ',
+            period: 'nov 2026 — atual',
+            bullets: [
+              'Melhoro a responsividade das páginas entregues ao usuário final, garantindo layouts consistentes em diferentes dispositivos e tamanhos de tela.',
+              'Valido fluxos de cadastro no front-end, identificando e corrigindo problemas que afetam a entrada de novos usuários.',
+            ],
+          },
+          {
+            name: 'Time de Renda Variável',
+            period: 'ago 2026 — nov 2026',
+            bullets: [
+              'Desenvolvi e mantive APIs em C#/.NET da plataforma de renda variável, em um ambiente de serviços financeiros de alto tráfego.',
+              'Atualizei 2 APIs em produção do .NET 8 para o .NET 10 e os drivers do MongoDB, validando as mudanças com testes automatizados antes do deploy.',
+              'Migrei APIs em produção para um novo API gateway, validando roteamento e integrações para garantir a continuidade de serviços críticos de negociação.',
+              'Monitorei releases e a saúde dos serviços com Dynatrace e Grafana, analisando dashboards de latência para reduzir o tempo de resposta (p95/p99).',
+            ],
+          },
         ],
       },
       {

@@ -29,7 +29,7 @@ export const site: {
     url: 'https://www.linkedin.com/in/vinicius-de-paula-santos-dev',
   },
   cv: {
-    pt: null, // quando existir: '/cv/vinicius-santos-pt.pdf'
+    pt: '/cv/vinicius-santos-pt.pdf',
     en: '/cv/vinicius-santos-en.pdf',
   },
 };
